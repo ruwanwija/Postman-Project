@@ -1,0 +1,23 @@
+[
+  {
+    "studentId": "STU002",
+    "name": "Nimali Silva",
+    "address": "12 Kandy Road, Peradeniya",
+    "grade": "Grade 11",
+    "createdAt": "2026-04-05T02:26:32.568Z"
+  },
+  {
+    "studentId": "STU005",
+    "name": "Kamal Perera",
+    "address": "45 Galle Road, Colombo 03",
+    "grade": "Grade 10",
+    "createdAt": "2026-04-05T02:33:42.149Z"
+  },
+  {
+    "studentId": "ST010",
+    "name": "Ruwan",
+    "address": "123 Main Street",
+    "grade": "Grade 11",
+    "createdAt": "2026-04-05T02:37:22.711Z"
+  }
+]
